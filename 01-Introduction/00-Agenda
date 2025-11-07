@@ -1,0 +1,48 @@
+#  Shell Scripting Tutorial
+
+This repository contains a complete Shell Scripting learning path for DevOps Engineers.  
+It covers basics to advanced concepts with practical examples.
+
+##  Agenda
+
+### 01 - Introduction
+- Introduction to Shell Scripting  
+- Installation and Tools  
+- What is Shell Script?  
+- Why DevOps Engineers Learn Shell Scripting  
+- Shell Scripting Standards  
+- Sample Script  
+
+### 02 - Basics
+- How to Run Shell Script  
+- Variables and Types  
+- User-defined Variables  
+- Comments in Scripts  
+- Command Line Arguments  
+
+### 03 - Commands
+- echo & read Commands  
+- User Input Commands  
+- Read Command Examples  
+
+### 04 - Operators
+- Arithmetic Operators  
+- bc Command (Bash Calculator)  
+- Relational Operators  
+- Logical Operators  
+- String Test Operators  
+- File Test Operators  
+
+### 05 - Control Statements
+- if-else, elif Statement  
+- Case Statement  
+- Examples (if-else, case)  
+
+### 06 - Advanced Concepts
+- Loops  
+- Functions  
+- Arrays  
+- Error Handling & Exit Status  
+- Scheduling Scripts (Cron)  
+- File Processing (grep, awk, sed)  
+- Examples

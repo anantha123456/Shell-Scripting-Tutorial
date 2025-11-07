@@ -1,61 +1,37 @@
-### shell-scripting-tutorial
+#  01 - Introduction to Shell Scripting
 
-# 01-Introduction
-
-    ├── 01-introduction-to-shell-scripting.md
-    ├── 02-how-to-install-shell-and-tools.md 
-    ├── 03-what-is-shell-script.md
-    ├── 04-why-devops-engineers-learn-shell-scripting.md 
-    ├── 05-shell-scripting-standards.md
-    └── 06-sample-shell-script.sh
-
-# 02-Basics
-
-    ├── 01-how-to-run-shell-script.md
-    ├── 02-variables-in-shell-script.md
-    ├── 03-types-of-variables.md
-    ├── 04-user-defined-variables.md
-    ├── 05-comments-in-shell-scripting.md
-    └── 06-command-line-arguments.md
-
-# 03-Commands
-
-    ├── 01-echo-and-read-commands.md
-    ├── 02-user-input-commands.md
-    └── 03-read-command-examples.sh
-
-# 04-Operators
-
-    ├── 01-arithmetic-operators.md
-    ├── 02-bc-command-bash-calculator.md
-    ├── 03-relational-operators.md
-    ├── 04-logical-operators.md
-    ├── 05-string-test-operators.md
-    └── 06-file-test-operators.md
-
-# 05-Control-Statements
-
-    ├── 01-if-else-elif-statement.md
-    ├── 02-case-statement.md
-    └── examples/
-      ├── ifelse-example.sh
-      ├── case-example.sh
-
-# 06-Advanced-Concepts
-
-    ├── 01-loops-in-shell-scripting.md
-    ├── 02-functions-in-shell-scripting.md
-    ├── 03-arrays-in-shell-scripting.md
-    ├── 04-error-handling-and-exit-status.md
-    ├── 05-scheduling-scripts-with-cron.md
-    ├── 06-file-processing-with-grep-awk-sed.md
-    └── examples/
-      ├── for-loop-example.sh
-      ├── while-loop-example.sh
-      ├── function-example.sh
-      ├── cron-example.txt
-      ├── grep-awk-sed-example.sh
+Welcome to the first section of the **Shell Scripting Tutorial**!  
+This section covers the fundamentals of shell scripting — what it is, why it's used, and how to set up your environment.
 
 
+##  Files in this Folder
 
+**01-introduction-to-shell-scripting.md** - Overview of shell scripting, its purpose, and importance in DevOps. 
+**02-how-to-install-shell-and-tools.md**  - Steps to install Linux shell environments like Bash, Zsh, and tools like `nano`,`vim`, and `VS Code`. 
+**03-what-is-shell-script.md**    -  Detailed explanation of what a shell script is, how it works, and real examples.
+**04-why-devops-engineers-learn-shell-scripting.md** - Explains why shell scripting is essential for automation, CI/CD, and cloud management.
+**05-shell-scripting-standards.md** - Best practices, naming conventions, and scripting standards for writing clean and efficient scripts.
+**06-sample-shell-script.sh** - A simple hands-on script to print system info and demonstrate how shell scripts run. 
+
+
+##  Learning Objectives
+By completing this module, you will:
+- Understand what Shell Scripting is and its role in DevOps.
+- Learn how to install and set up a shell environment.
+- Write and execute your first shell script.
+- Follow standard scripting guidelines used in real-world projects.
+
+
+## Example Script
+
+#!/bin/bash
+
+# 06-sample-shell-script.sh
+# A simple script to display system information
+
+echo "Welcome to Shell Scripting!"
+echo "Today's date: $(date)"
+echo "Current logged-in user: $USER"
+echo "System uptime:"
+uptime
 
