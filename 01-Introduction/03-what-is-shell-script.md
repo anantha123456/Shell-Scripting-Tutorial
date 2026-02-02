@@ -14,8 +14,8 @@ A **Shell Script** is a file that contains commands written for the **shell (com
 #!/bin/bash
 echo "This is my first shell script."
 
-✅ Save as myscript.sh
-✅ Run:
+- Save as myscript.sh
+- Run:
 
 chmod +x myscript.sh
 ./myscript.sh
