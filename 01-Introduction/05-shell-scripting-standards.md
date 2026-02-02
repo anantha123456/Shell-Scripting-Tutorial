@@ -1,12 +1,10 @@
 ## What is “Shell Scripting Standards”?
-
- These are rules & best practices to write clean, safe, and easy-to-understand shell scripts.
+These are rules & best practices to write clean, safe, and easy-to-understand shell scripts.
 
 # Why we use standards?
-
 Because without them:
 
-- Your script may crash suddenly 
+- our script may crash suddenly 
 - It’ll be hard for others to understand 
 - Bugs will hide silently 
 
@@ -16,22 +14,22 @@ With standards:
 - Easy to debug 
 - Works the same everywhere 
 
-✅ Important Rules
+# Important Rules
 
-1️⃣ Always start with a shebang line
+1. Always start with a shebang line
 
 It tells the system which shell to use.
 #!/bin/bash
 
-2️⃣ Use comments (#) to explain your code
+2. Use comments (#) to explain your code
 # This script prints your name
 
-3️⃣ Use clear variable names
+3. Use clear variable names
 
 name="Anantha"
 echo "My name is $name"
 
-4️⃣ Check for errors after commands
+4. Check for errors after commands
 After each command, the system stores a code:
 
 ls /nonexistentfolder
@@ -51,10 +49,10 @@ So it fails and gives an error.
 - fi → end of the block
 
 
-5️⃣ Make the script executable
+5. Make the script executable
 chmod +x myscript.sh
 
-6️⃣ Indent properly
+6. Indent properly
 Use spaces/tabs to make code look neat and easy to read.
 
 ## Simple Example:
